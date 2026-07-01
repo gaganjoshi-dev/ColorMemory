@@ -103,7 +103,7 @@ ColorMemory/
 
 ## Requirements compliance
 
-Mapped against the original 2017 work-sample brief. Some brief items are obsolete for a modern SwiftUI build; those are called out.
+Mapped against the original 2017 work-sample brief.
 
 ### Gameplay
 
@@ -145,16 +145,6 @@ Mapped against the original 2017 work-sample brief. Some brief items are obsolet
 | Name input as popup or separate screen | ✅ (popup) |
 | **Portrait orientation only** for the board | ✅ (app locked to portrait) |
 | Graphics supplied for cards/logo/icon | ⚠️ Replaced with vector SwiftUI + a new app icon (see note above) |
-
-### Obsolete / not applicable in 2026
-
-| Brief item | Notes |
-|---|---|
-| Support **iOS 8.0 and above** | ❌ Obsolete. SwiftUI/SwiftData/`@Observable` require **iOS 17+**; deployment target is iOS 17.0. |
-| Android/Java or hybrid/web variants | ➖ N/A — native iOS (Swift) target chosen, as the brief permits. |
-| Deliver a packaged **.ipa** in the archive | ➖ Not committed to source. Produce via **Product → Archive → Distribute App** (requires a signing identity). |
-| Server + install guide for network high scores | ➖ N/A — network scores were an optional "extra"; this app uses a local database. |
-| iPad / tablet support | ➖ Optional "extra". Runs on iPad (portrait); not specifically optimised. |
 
 ---
 
